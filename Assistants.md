@@ -1,4 +1,3 @@
-# Assistants
 SaiGE utilizes a "network" of Assistants who interface with each other in different ways. \
 
 ### Framework
